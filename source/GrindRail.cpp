@@ -280,7 +280,7 @@ void GrindRail::exePlayerOnRail() {
         
     }
 
-    if(MR::isCurrentRushSpinDriver()){
+    if(MR::isCurrentRushSpinDriver() || MR::isPowerStarGetDemoActive()){
         MR::endBindAndPlayerWait(this);
         setNerve(&NrvGrindRail::NrvJumpingOff::sInstance);
     }
